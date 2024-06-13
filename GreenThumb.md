@@ -4,7 +4,7 @@ Welcome to the Advance-Software-Project wiki!
 GreenThumb a platform designed to promote urban gardening, sustainable living, and community-driven food production. The platform will serve as a hub for individuals, communities, and organizations to collaborate, share knowledge, and access resources related to urban gardening and sustainable living practices. Here, Admins oversee operations, maintaining platform integrity, creativity meets productivity, driving crafting projects to successful completion.
 
 ## Main Features
-Community Gardens: it is a directory of community gardens, including their locations, available plots, allowing users to find and join local gardening initiatives.
+**Community Gardens**: it is a directory of community gardens, including their locations, available plots, allowing users to find and join local gardening initiatives.
 
 **Crop Planning and Tracking**: Users can plan and track their gardening activities, including crop rotations, planting schedules, and harvest records, enabling data-driven decision making and resource optimization.
 
