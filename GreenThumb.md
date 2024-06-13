@@ -22,11 +22,17 @@ GreenThumb a platform designed to promote urban gardening, sustainable living, a
 
 ## Technologies Used
 **Node.js**: Backend development platform.
+
 **MySQL**: Database.
+
 **Sequelize**: Promise-based Node.js ORM for database management.
+
 **Postman**: API building and documentation tool.
+
 **Git**: Version control system.
+
 **Superset**: Tool for data exploration and visualization.
+
 
 ## API Documentation
 The API is fully documented using Postman. Access the documentation [here] (link).
