@@ -5,7 +5,7 @@ Welcome to the Advance-Software-Project wiki!
 
 * [Main Features](https://github.com/lemarafuad/Advance-Software-Project/wiki/GreenThumb#main-features)
 
-* [Additional Feature](https://github.com/lemarafuad/Advance-Software-Project/wiki/GreenThumb#additional_feature)
+* [Additional Feature](https://github.com/lemarafuad/Advance-Software-Project/wiki/GreenThumb#additional-feature)
 
 * [Technologies Used](https://github.com/lemarafuad/Advance-Software-Project/wiki/GreenThumb#technologies-used)
 
