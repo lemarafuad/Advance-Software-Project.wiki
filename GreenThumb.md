@@ -42,8 +42,6 @@ GreenThumb a platform designed to promote urban gardening, sustainable living, a
 
 * **Git**: Version control system.
 
-* **Superset**: Tool for data exploration and visualization.
-
 
 ## API Documentation
 The API is fully documented using Postman. Access the documentation [here] ([link](https://documenter.getpostman.com/view/34829273/2sA3XPENr4)).
