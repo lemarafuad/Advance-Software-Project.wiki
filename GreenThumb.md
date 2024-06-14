@@ -1,15 +1,15 @@
 Welcome to the Advance-Software-Project wiki!
 
 ## Table of Contents:
-* [Introduction](https://github.com/lemarafuad/Advance-Software-Project/wiki#introduction)
+* [Introduction](https://github.com/lemarafuad/Advance-Software-Project/wiki/GreenThumb#introduction)
 
-* [Main Features](https://github.com/lemarafuad/Advance-Software-Project/wiki#main-features)
+* [Main Features](https://github.com/lemarafuad/Advance-Software-Project/wiki/GreenThumb#main-features)
 
-* [Additional Feature](https://github.com/lemarafuad/Advance-Software-Project/wiki#additional_feature)
+* [Additional Feature](https://github.com/lemarafuad/Advance-Software-Project/wiki/GreenThumb#additional_feature)
 
-* [Technologies Used](https://github.com/lemarafuad/Advance-Software-Project/wiki#technologies-used)
+* [Technologies Used](https://github.com/lemarafuad/Advance-Software-Project/wiki/GreenThumb#technologies-used)
 
-* [API Documentation](https://github.com/lemarafuad/Advance-Software-Project/wiki#api-documentation)
+* [API Documentation](https://github.com/lemarafuad/Advance-Software-Project/wiki/GreenThumb#api-documentation)
 
 ## Introduction
 GreenThumb a platform designed to promote urban gardening, sustainable living, and community-driven food production. The platform will serve as a hub for individuals, communities, and organizations to collaborate, share knowledge, and access resources related to urban gardening and sustainable living practices. Here, Admins oversee operations, maintaining platform integrity, creativity meets productivity, driving crafting projects to successful completion.
