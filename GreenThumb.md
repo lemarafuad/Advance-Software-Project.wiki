@@ -44,7 +44,7 @@ GreenThumb a platform designed to promote urban gardening, sustainable living, a
 
 
 ## API Documentation
-The API is fully documented using Postman. Access the documentation [here] ([link](https://documenter.getpostman.com/view/34829273/2sA3XPENr4)).
+The API is fully documented using Postman. Access the documentation ([here](https://documenter.getpostman.com/view/34829273/2sA3XPENr4)).
 
 ## Demo
-click on the following link to watch the demo video [link](https://drive.google.com/drive/folders/1UdNN2kKVbV4T4zS_OKpBmSRTOpXa60mO?usp=sharing).
+click on the following link to watch the demo video [here](https://drive.google.com/drive/folders/1UdNN2kKVbV4T4zS_OKpBmSRTOpXa60mO?usp=sharing).
