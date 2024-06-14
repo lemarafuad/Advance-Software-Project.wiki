@@ -18,7 +18,7 @@ GreenThumb a platform designed to promote urban gardening, sustainable living, a
 
 ## Additional Feature
 
-**Weather and Climate Data**: Integrate with weather APIs to provide accurate local climate data, enabling users to make informed decisions about planting schedules, watering needs, and crop suitability.
+* **Weather and Climate Data**: Integrate with weather APIs to provide accurate local climate data, enabling users to make informed decisions about planting schedules, watering needs, and crop suitability.
 
 ## Technologies Used
 * **Node.js**: Backend development platform.
